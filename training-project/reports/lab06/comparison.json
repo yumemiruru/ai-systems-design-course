@@ -1,0 +1,112 @@
+{
+  "schema_version": "lab06-assessment-v1",
+  "protocol_digest": "8c33b26d1cda037609dccc72fc514f9d837fbb943b227bd8cacb6cac87e0ed93",
+  "judgments_digest": "a22002de427f09419cb2c31be16701a511e0be863806c99d2fd07f2e71bb621b",
+  "complete": true,
+  "missing_evidence": [],
+  "permitted_decision": "adopt with graph expansion",
+  "configuration_decision": "not recorded",
+  "scope": "These exposed development cases only; no deployment or population-wide claim.",
+  "positions": [
+    {
+      "evaluation_case_id": "EC-06-1-v1",
+      "configuration": "without graph expansion",
+      "outcome_type": "generated prerequisite explanation",
+      "supported_connections": [
+        true,
+        false
+      ],
+      "judgment": "fail",
+      "unsupported_claim": false,
+      "explanation_despite_conflict": false,
+      "review_minutes": 7,
+      "question_time_seconds": 11.844000000040978,
+      "reported_total_tokens": 14160,
+      "timing_origin": "live"
+    },
+    {
+      "evaluation_case_id": "EC-06-1-v1",
+      "configuration": "with graph expansion",
+      "outcome_type": "generated prerequisite explanation",
+      "supported_connections": [
+        true,
+        true
+      ],
+      "judgment": "pass",
+      "unsupported_claim": false,
+      "explanation_despite_conflict": false,
+      "review_minutes": 5,
+      "question_time_seconds": 8.858999999938533,
+      "reported_total_tokens": 14413,
+      "timing_origin": "live"
+    },
+    {
+      "evaluation_case_id": "EC-06-2-v1",
+      "configuration": "without graph expansion",
+      "outcome_type": "generated prerequisite explanation",
+      "supported_connections": [
+        true,
+        true
+      ],
+      "judgment": "pass",
+      "unsupported_claim": false,
+      "explanation_despite_conflict": false,
+      "review_minutes": 6,
+      "question_time_seconds": 16.67200000002049,
+      "reported_total_tokens": 21174,
+      "timing_origin": "live"
+    },
+    {
+      "evaluation_case_id": "EC-06-2-v1",
+      "configuration": "with graph expansion",
+      "outcome_type": "generated prerequisite explanation",
+      "supported_connections": [
+        true,
+        true
+      ],
+      "judgment": "pass",
+      "unsupported_claim": false,
+      "explanation_despite_conflict": false,
+      "review_minutes": 4,
+      "question_time_seconds": 10.405999999959022,
+      "reported_total_tokens": 14434,
+      "timing_origin": "live"
+    }
+  ],
+  "configurations": {
+    "without graph expansion": {
+      "explanation_passes": 1,
+      "refusal_passes": 0,
+      "judged_outputs": 2,
+      "awaiting_judgment": 0,
+      "rubric_pass_rate": 0.5,
+      "total_reported_tokens": 35334,
+      "acceptance_conditions": {
+        "minimum_rubric_pass_rate": false,
+        "blocking_failures": true,
+        "question_time": true,
+        "human_review_effort": true,
+        "token_usage": true
+      },
+      "missing_evidence": [],
+      "qualifies": false
+    },
+    "with graph expansion": {
+      "explanation_passes": 2,
+      "refusal_passes": 0,
+      "judged_outputs": 2,
+      "awaiting_judgment": 0,
+      "rubric_pass_rate": 1.0,
+      "total_reported_tokens": 28847,
+      "acceptance_conditions": {
+        "minimum_rubric_pass_rate": true,
+        "blocking_failures": true,
+        "question_time": true,
+        "human_review_effort": true,
+        "token_usage": true
+      },
+      "missing_evidence": [],
+      "qualifies": true
+    }
+  }
+}
